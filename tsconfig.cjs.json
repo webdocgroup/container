@@ -2,8 +2,7 @@
     "extends": "./tsconfig.build.json",
     "compilerOptions": {
         "module": "CommonJS",
-        "target": "ES2024",
-        "esModuleInterop": true,
+        "target": "ES2025",
         "outDir": "dist/cjs"
     }
 }

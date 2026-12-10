@@ -4,7 +4,6 @@
         "module": "NodeNext",
         "moduleResolution": "NodeNext",
         "outDir": "dist/esm",
-        "target": "ES2024",
-        "allowSyntheticDefaultImports": true
+        "target": "ES2025"
     }
 }
