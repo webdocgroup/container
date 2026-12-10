@@ -55,7 +55,6 @@
   },
   "homepage": "https://github.com/webdocgroup/container#readme",
   "devDependencies": {
-    "eslint-plugin-simple-import-sort": "^12.1.1",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "typescript": "^7.0.2",

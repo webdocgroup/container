@@ -1,7 +1,6 @@
 {
     "$schema": "./node_modules/oxlint/configuration_schema.json",
     "plugins": ["typescript"],
-    "jsPlugins": ["eslint-plugin-simple-import-sort"],
     "categories": {
         "correctness": "off"
     },
@@ -89,8 +88,6 @@
         ],
         "no-lonely-if": "error",
         "prefer-const": "error",
-        "simple-import-sort/imports": "error",
-        "simple-import-sort/exports": "error",
         "typescript/ban-ts-comment": "error",
         "typescript/no-duplicate-enum-values": "error",
         "typescript/no-empty-object-type": "error",
@@ -136,10 +133,8 @@
         {
             "files": ["*.ts"],
             "rules": {
-                "no-shadow": ["error"],
-                "simple-import-sort/imports": ["error"]
-            },
-            "jsPlugins": ["eslint-plugin-simple-import-sort"]
+                "no-shadow": ["error"]
+            }
         }
     ]
 }

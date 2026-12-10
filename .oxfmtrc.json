@@ -10,6 +10,7 @@
     "tabWidth": 4,
     "semi": true,
     "printWidth": 80,
+    "sortImports": true,
     "sortPackageJson": false,
     "ignorePatterns": [
         "dist/",
