@@ -28,7 +28,8 @@
     "check-types": "tsc --noEmit",
     "test": "jest",
     "test-ci": "jest --ci",
-    "pretty": "prettier --write ."
+    "pretty": "oxfmt",
+    "pretty:check": "oxfmt --check"
   },
   "files": [
     "dist"
@@ -55,8 +56,8 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "prettier": "^3.6.2",
     "ts-jest": "^29.4.1",
     "typescript": "^5.9.2"
   },
