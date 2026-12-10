@@ -8,6 +8,7 @@
         "**/node_modules/*",
         "dist",
         "__mocks__",
-        "**/*.test.ts"
+        "**/*.test.ts",
+        "vitest.config.mts"
     ]
 }
