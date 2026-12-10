@@ -1,8 +1,13 @@
-/** @type {import('ts-jest').JestConfigWithTsJest} */
+/** @type {import('jest').Config} */
 process.env.TZ = 'UTC';
 
 module.exports = {
-    preset: 'ts-jest',
+    transform: {
+        '^.+\\.tsx?$': [
+            '@swc/jest',
+            { jsc: { parser: { syntax: 'typescript' } } },
+        ],
+    },
     testEnvironment: 'node',
     rootDir: './',
     fakeTimers: {

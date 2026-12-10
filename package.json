@@ -55,13 +55,14 @@
   },
   "homepage": "https://github.com/webdocgroup/container#readme",
   "devDependencies": {
+    "@swc/core": "^1.16.30",
+    "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "jest": "^30.5.2",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "ts-jest": "^29.4.1",
-    "typescript": "^5.9.2"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "ulid": "^3.0.1"
