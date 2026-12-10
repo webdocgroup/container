@@ -18,3 +18,7 @@ yarn-error.*
 *.tsbuildinfo
 
 dist/
+
+# npm auth
+.npmrc
+
