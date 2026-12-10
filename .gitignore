@@ -3,6 +3,7 @@ node_modules/
 
 # debug
 npm-debug.*
+pnpm-debug.*
 yarn-debug.*
 yarn-error.*
 

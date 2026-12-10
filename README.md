@@ -7,7 +7,7 @@ The Webdoc service container is a simple tool for managing class dependencies an
 ## Installation
 
 ```bash
-npm install @webdocgroup/container
+pnpm add @webdocgroup/container
 ```
 
 ## Usage

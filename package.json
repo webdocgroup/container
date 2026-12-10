@@ -15,6 +15,7 @@
   "engines": {
     "node": "22"
   },
+  "packageManager": "pnpm@12.18.0",
   "publishConfig": {
     "access": "public"
   },
@@ -22,9 +23,9 @@
     "clean-dist": "rm -rf dist",
     "build:esm": "tsc --project tsconfig.esm.json",
     "build:cjs": "tsc --project tsconfig.cjs.json",
-    "build": "npm run clean-dist && npm run build:esm && npm run build:cjs",
+    "build": "pnpm run clean-dist && pnpm run build:esm && pnpm run build:cjs",
     "lint": "oxlint",
-    "prepublishOnly": "npm run build",
+    "prepublishOnly": "pnpm run build",
     "check-types": "tsc --noEmit",
     "test": "jest",
     "test-ci": "jest --ci",
@@ -56,6 +57,7 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
+    "jest": "^30.5.2",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "ts-jest": "^29.4.1",
